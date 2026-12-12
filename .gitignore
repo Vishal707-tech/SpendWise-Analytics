@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+Untitled-Copy1.ipynb
+.venv/
+venv/
+.env
+.DS_Store
