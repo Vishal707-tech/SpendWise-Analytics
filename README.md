@@ -40,3 +40,14 @@ UCI Online Retail Dataset containing retail transactions from 2010–2011.
 
 ## Project Objective
 To demonstrate practical data science skills through data preprocessing, exploratory data analysis, machine learning, forecasting, and dashboard development.
+
+## Dashboard Preview
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### Sales and Customer Analysis
+![Dashboard Analysis](screenshots/dashboard-analysis.png)
+
+### Weekly Revenue Forecast
+![Revenue Forecast](screenshots/revenue-forecast.png)
